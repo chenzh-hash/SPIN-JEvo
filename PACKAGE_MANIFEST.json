@@ -1,0 +1,112 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 86,
+    "sha256": "2f80a1faaff52e1dc89a6ca55e2bd74b9e7f0dfe44faaa4b52d2ae0b72d7af5f"
+  },
+  {
+    "path": "README.md",
+    "bytes": 7088,
+    "sha256": "2c7071c7c5e659c15ff0dc6f71fabcaefd87d1bf4ef10ca9fa9e58da26463662"
+  },
+  {
+    "path": "configs/paper_protocol.json",
+    "bytes": 1155,
+    "sha256": "157242ad2b7cee0f045b0be9485216e87e8cf9d4551bf918570acaf09f1d7c2d"
+  },
+  {
+    "path": "data/README.md",
+    "bytes": 365,
+    "sha256": "d215c3d83fa8ba0121048052f62595a7d75c35619cf81880919596b7e557aa3e"
+  },
+  {
+    "path": "data/reference_seeds/ccda_functional_seed_records_22.fasta",
+    "bytes": 1054,
+    "sha256": "c6483b53028a5570e02f24ba6dac295240b9774b9bf7085b3755ae43f3adf96b"
+  },
+  {
+    "path": "data/reference_seeds/ccda_functional_seeds_21_unique.fasta",
+    "bytes": 1134,
+    "sha256": "8c1a2ca81a29f5a5852060ab077161526ab608db28d474a463999591d68fcf6d"
+  },
+  {
+    "path": "data/reference_seeds/tada_functional_seeds_10.fasta",
+    "bytes": 1773,
+    "sha256": "c3d4e597cf1d9b4fba1a62e732e431ec842f5e736588491cad20f415715caca1"
+  },
+  {
+    "path": "data/training/ccda_positive_22.csv",
+    "bytes": 1124,
+    "sha256": "481592c447715018d6f75d11bf902bf81bec2582d2a13d5dda3387a32b20028e"
+  },
+  {
+    "path": "data/training/manifest.json",
+    "bytes": 457,
+    "sha256": "3ef13c7a00dfe5f95272e6b359ac751192a5ca0431462918124fb4da75c94720"
+  },
+  {
+    "path": "data/training/tada_positive_10.csv",
+    "bytes": 1819,
+    "sha256": "c13ae5ff82a328e10b2e1b25da4c892feb17dc63e380b0732a1c27014e437943"
+  },
+  {
+    "path": "docs/weights_figshare.json",
+    "bytes": 5733,
+    "sha256": "0fd5c94943c2203f54b4a7f91619a7dbde606409fa7e13acbcd7449e8b4288e4"
+  },
+  {
+    "path": "environment.yml",
+    "bytes": 217,
+    "sha256": "93db5daeb50ec275b0ac0b404d8687f6bd65e63d1df1af3f750295d24ca6544e"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 57,
+    "sha256": "fb3d2517923603d355b14daea04b063516971713da7cd1558f5cc93836ff6a93"
+  },
+  {
+    "path": "scripts/evolve_tada_segmasker.sh",
+    "bytes": 1424,
+    "sha256": "95e2d44c1b42916b8f948460b0321a4a7c4d536c6e5789d68020b1b20ebc619b"
+  },
+  {
+    "path": "scripts/train_tada_lora.sh",
+    "bytes": 975,
+    "sha256": "5adf39f9969c723348a4cdaf6638aefac683b4de4c6a84bce20640ed5c8703da"
+  },
+  {
+    "path": "src/evolve_with_ga.py",
+    "bytes": 9880,
+    "sha256": "6a08e712280f1fa5d1024b3b2c228a252c2e88e70a2a3193e8a284c42d25b288"
+  },
+  {
+    "path": "src/ga_utils.py",
+    "bytes": 1512,
+    "sha256": "8a4affb02dbff1ea7736aaa77ad8ab26f6a8f045f31c4232f565fd2f95808fc9"
+  },
+  {
+    "path": "src/train_lora_classifier.py",
+    "bytes": 4018,
+    "sha256": "055128215ec13b7d29dac209b87e7d881abc4a0872a62d06855d7e64244b837b"
+  },
+  {
+    "path": "data/natural_references.zip",
+    "bytes": 7303933,
+    "sha256": "c986eba5a88ffab3bec4a941050492878a2d07244814160b0e8c3382617e54d4"
+  },
+  {
+    "path": "data/study_sequences.zip",
+    "bytes": 323611,
+    "sha256": "a901f32771a412f3fa67f3ff83013ccb2df7cec60f90955c909d2851a3bb8722"
+  },
+  {
+    "path": "data/SI_tables.zip",
+    "bytes": 11409,
+    "sha256": "914be5c2c4396c839a6bf83c0a7e312af9ce1a358f4d9acc192c70be7126df76"
+  },
+  {
+    "path": "data/analysis_ready.zip",
+    "bytes": 20702947,
+    "sha256": "21f30bb99a207d8f62f9de770da76688c41408a7ea9799b7b72e4f49863b4d12"
+  }
+]

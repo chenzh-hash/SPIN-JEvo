@@ -1,0 +1,16 @@
+[
+  {
+    "path": "data/training/ccda_positive_22.csv",
+    "bytes": 1124,
+    "sha256": "481592c447715018d6f75d11bf902bf81bec2582d2a13d5dda3387a32b20028e",
+    "role": "positive_reference_only",
+    "source": "SI Table S5"
+  },
+  {
+    "path": "data/training/tada_positive_10.csv",
+    "bytes": 1819,
+    "sha256": "c13ae5ff82a328e10b2e1b25da4c892feb17dc63e380b0732a1c27014e437943",
+    "role": "positive_reference_only",
+    "source": "SI Table S1"
+  }
+]
